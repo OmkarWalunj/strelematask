@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "140869090408",
+    "project_id": "strelematask",
+    "storage_bucket": "strelematask.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:140869090408:android:c6486102fcaf60b0200fdd",
+        "android_client_info": {
+          "package_name": "com.example.strelema"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNET2I15Oaol7Zk8WCIYGTu_rO1033nfM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
